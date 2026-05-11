@@ -1,3 +1,5 @@
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=Momahmoses%2Fng-power-grid-intelligence&branch=main&mainModule=app.py)
+
 # ⚡ Nigeria Power Grid Outage Intelligence
 
 Analytics platform for understanding Nigeria's chronic power supply crisis across 12 Distribution Companies (DisCos), using **PySpark**, **GIS spatial analysis**, **Azure Synapse Analytics**, and a **Streamlit** dashboard.
